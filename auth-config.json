@@ -1,5 +1,6 @@
 {
-  "app": "RADITZ",
-  "version": "1.0",
-  "auth_enabled": true
+  "name": "Raditz12's Application",
+  "ownerid": "grK0Tpj9PX",
+  "secret": "93882d677c7d5f12087acc598d00062dff562741ac5ef67ea6611aa3b3bce404",
+  "version": "1.0"
 }
